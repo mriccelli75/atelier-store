@@ -25,19 +25,14 @@ export type Collection = {
 };
 
 export const hero = {
+  title: "The Holiday Edit",
   season: "Autumn–Winter 2026",
   description:
-    "Soft tailoring in wool and suede, and leather made to be carried every day.",
-  images: [
-    {
-      src: unsplash("1788999423198-d53358fa9ae0"),
-      alt: "Model in a brown wool suit holding a small dark handbag against a copper wall",
-    },
-    {
-      src: unsplash("1789163468152-db98c0ad041d"),
-      alt: "Model in a tan coat carrying a brown leather bag on a hillside",
-    },
-  ],
+    "Gifts worth giving and pieces to wear all season. Shop for the holidays.",
+  image: {
+    src: unsplash("1758229561242-9b9f1c1a00f7"),
+    alt: "Snow falling on a New York avenue, a lit Christmas tree standing in the median between apartment buildings",
+  },
 };
 
 export const newArrivalSlugs = [
