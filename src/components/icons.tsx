@@ -64,3 +64,9 @@ export const ChevronLeftIcon = (p: SVGProps<SVGSVGElement>) => (
     <path d="m15 5-7 7 7 7" />
   </Icon>
 );
+
+export const ArrowUpIcon = (p: SVGProps<SVGSVGElement>) => (
+  <Icon {...p}>
+    <path d="M12 20V5M6 11l6-6 6 6" />
+  </Icon>
+);

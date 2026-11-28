@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ComponentType, ReactNode, SVGProps } from "react";
 import {
   AccountIcon,
+  ArrowUpIcon,
   BagIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
@@ -71,6 +72,7 @@ const icons: { name: string; Icon: ComponentType<SVGProps<SVGSVGElement>>; use: 
   { name: "CloseIcon", Icon: CloseIcon, use: "Close" },
   { name: "ChevronLeftIcon", Icon: ChevronLeftIcon, use: "Back" },
   { name: "ChevronRightIcon", Icon: ChevronRightIcon, use: "Forward, submenu" },
+  { name: "ArrowUpIcon", Icon: ArrowUpIcon, use: "Back to top" },
 ];
 
 export default function DesignSystemPage() {
